@@ -2,7 +2,7 @@
 
 <p>🎓 Software Engineering student. Focused on Backend Development (Java/Spring Boot).</p>
 
-<p>📜 Graduated as a Systems Development Technician at <a href="https://www.firjan.com.br/" target="blank_">Firjan SENAI Maracanã</a>.</p>
+<p>📜 Graduated as a Systems Development Technician at <a href="https://www.firjan.com.br/senai" target="blank_">Firjan SENAI Maracanã</a>.</p>
 
 <p>🪪 <a href="https://ericbeltraoo.github.io" target="blank_">My Portfolio</a> — back-end projects, stack & contact.</p>
 
